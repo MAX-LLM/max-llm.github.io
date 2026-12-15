@@ -16,13 +16,11 @@ Run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root and 
 
 - [Research staff](https://max-llm.github.io/#research-staff)
 - [PhD students](https://max-llm.github.io/#phd-students)
-- [Project students](https://max-llm.github.io/#masters-medical-students)
+- [MSc & medical students](https://max-llm.github.io/#masters-medical-students)
 - [Alumni](https://max-llm.github.io/#alumni)
 
 The `/team/` shortcut leads to the same directory. The [CALREP Atlas](https://max-llm.github.io/CALREP_atlas/) is published separately.
 
 ## Assets
 
-Jasmine Abdy’s unmodified author portrait comes from [her article in *The Biochemist*](https://doi.org/10.1042/bio_2024_915), © Jasmine Abdy, published by Portland Press under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Keep the credit and licence links with the image.
-
-The lab mark, social preview and other team portraits came from the original team page. The decorative brain illustration was generated with OpenAI image generation. DM Sans and Newsreader are self-hosted under the SIL Open Font License. The GitHub mark is from Primer Octicons. The accompanying licence files are in [assets](assets/).
+The lab mark, social preview and original team portraits came from the previous team page. The lab supplied additional portraits. The decorative brain illustration was generated with OpenAI image generation. DM Sans and Newsreader are self-hosted under the SIL Open Font License. The GitHub mark is from Primer Octicons. The accompanying licence files are in [assets](assets/).

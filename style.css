@@ -116,9 +116,10 @@ h2 { font-size: clamp(2.6rem, 3.75vw, 3.25rem); line-height: 1.06; }
 .portrait { flex: 0 0 auto; width: clamp(76px, 7.1vw, 96px); height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; background: #e4eeff; }
 .portrait[src$="yiu-ching-siu.jpeg"] { object-position: center 17%; }
 .portrait[src$="taiyu-zhu.jpg"] { object-position: center 30%; }
-.portrait.full-photo { border-radius: 0; object-fit: contain; background: transparent; }
-.photo-credit { color: #586982; font-size: .8rem; margin-top: 8px; }
-.photo-credit a { text-decoration: underline; text-underline-offset: 2px; }
+.portrait-frame { position: relative; overflow: hidden; }
+.portrait-frame img { position: absolute; top: 50%; left: 50%; max-width: none; height: auto; }
+.portrait-frame img[src$="leo-zhang.png"] { width: 238%; transform: translate(-47.5%, -22%); }
+.portrait-frame img[src$="jasmine-abdy.png"] { width: 188%; transform: translate(-26.6%, -60.5%); }
 .initials { display: grid; place-items: center; font: 500 2rem Newsreader, Georgia, serif; padding-top: .17em; color: var(--blue); }
 .person h3, .person h4 { margin: 0; font-size: clamp(1.12rem, 1.6vw, 1.34rem); line-height: 1.15; font-weight: 700; letter-spacing: -.038em; text-wrap: balance; overflow-wrap: anywhere; }
 .person h3 a { gap: 5px; width: fit-content; }
@@ -137,7 +138,7 @@ h2 { font-size: clamp(2.6rem, 3.75vw, 3.25rem); line-height: 1.06; }
   .people .person { display: grid; grid-template-columns: auto 1fr; align-content: start; gap: 12px 21px; }
   .people .identity { display: contents; }
   .people .portrait { grid-row: span 2; }
-  .people .project, .people .photo-credit { grid-column: 2; margin: 0; }
+  .people .project { grid-column: 2; margin: 0; }
 }
 
 /* Research and enquiries */
