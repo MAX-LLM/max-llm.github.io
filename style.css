@@ -79,16 +79,25 @@ nav a[aria-current]::after { content: ""; height: 2px; background: currentColor;
 .hero .institution { display: flex; align-items: center; gap: 12px; font-size: .8rem; line-height: 1.4; font-weight: 740; text-transform: uppercase; letter-spacing: .14em; color: #e2231a; }
 .institution::before { content: ""; width: 30px; height: 2px; background: currentColor; }
 h2 { font-family: Newsreader, Georgia, serif; font-weight: 490; letter-spacing: -.035em; }
-h1 { font-size: min(4.85vw, 4.1rem); line-height: 1.08; margin: 22px 0 0; font-weight: 580; letter-spacing: -.035em; }
-h1 em {
+h1 { margin: 30px 0 0; font: 465 min(3.12vw, 2.64rem)/1.12 Newsreader, Georgia, serif; letter-spacing: -.025em; }
+h1 em { color: var(--blue); }
+h1 span {
   display: block;
-  margin-top: .14em;
-  font: italic 455 1.12em/1.03 Newsreader, Georgia, serif;
-  text-wrap: balance;
-  color: var(--blue);
-  letter-spacing: -.022em;
+  font: 630 1.28em/1.14 "DM Sans", Arial, sans-serif;
+  letter-spacing: -.04em;
 }
-.acronym { font-size: clamp(1.23rem, 1.95vw, 1.66rem); font-weight: 690; letter-spacing: .045em; line-height: 1.2; margin-block: .4em .78em; }
+.acronym {
+  display: flex;
+  align-items: center;
+  gap: .7em;
+  margin: .62em 0 1.1em;
+  color: var(--blue);
+  font-size: clamp(1.05rem, 1.55vw, 1.3rem);
+  font-weight: 670;
+  letter-spacing: .065em;
+  line-height: 1.2;
+}
+.acronym::after { content: ""; width: 6.5em; height: 1px; background: linear-gradient(90deg, #7da6f7, transparent); }
 .join p, .split > div:first-child p { color: var(--copy); font-size: clamp(1.045rem, 1.34vw, 1.165rem); line-height: 1.6; }
 .intro { width: 91%; text-wrap: pretty; color: var(--copy); font-size: clamp(1.015rem, 1.31vw, 1.125rem); line-height: 1.55; }
 .intro p + p { margin-top: .65em; }
@@ -153,6 +162,14 @@ h2 { font-size: clamp(2.6rem, 3.75vw, 3.25rem); line-height: 1.06; }
   .people .identity { display: contents; }
   .people .portrait { grid-row: span 2; }
   .people .project { grid-column: 2; margin: 0; }
+}
+.lab-lead { grid-column: 1 / -1; }
+.lab-lead .lectureship { font-size: .965rem; line-height: 1.4; margin-bottom: .15em; text-wrap: balance; }
+.lab-lead .portrait { width: clamp(90px, 8.4vw, 110px); }
+@media(min-width:801px) {
+  .people .lab-lead { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: inherit; align-items: center; }
+  .people .lab-lead .identity { display: flex; }
+  .lab-lead .project { margin: 0; }
 }
 
 /* Research and enquiries */
@@ -232,7 +249,7 @@ footer { border-top: 1px solid var(--line); }
   .hero { background: radial-gradient(ellipse 75% 43% at 50% 82%, #d8f5ff, #eff5ff 63%, transparent), #fff; }
   .hero-inner { flex-direction: column; align-items: flex-start; padding-block: 36px 18px; }
   .hero-copy { width: 100%; }
-  h1 { font-size: min(9.15vw, 3.8rem); margin-top: 18px; }
+  h1 { font-size: min(5.95vw, 2.5rem); margin-top: 22px; }
   .hero .institution { font-size: .705rem; gap: 10px; }
   .institution::before { width: 25px; }
   .acronym { margin-block: .48em .9em; }
