@@ -4,6 +4,8 @@ const compact = matchMedia('(max-width: 800px)');
 const filters = document.querySelector('.filters');
 const buttons = [...filters.querySelectorAll('button')];
 const people = [...document.querySelectorAll('.person')];
+const currentTeam = document.querySelector('.people');
+const alumni = document.querySelector('#alumni');
 const results = document.querySelector('#results');
 
 function setMenu(open) {
@@ -31,10 +33,16 @@ function showGroup(group) {
   for (const button of buttons) {
     button.setAttribute('aria-pressed', String(button.dataset.filter === group));
   }
+  currentTeam.hidden = group === 'alumni';
+  alumni.hidden = group !== 'all' && group !== 'alumni';
   for (const person of people) {
     person.hidden = group !== 'all' && group !== person.dataset.group;
   }
-  results.textContent = people.filter(p => !p.hidden).length + ' team members shown.';
+  const shown = people.filter(p => !p.hidden);
+  const former = shown.filter(p => p.dataset.group === 'alumni').length;
+  const current = shown.length - former;
+  results.textContent = [current && `${current} current team members`, former && `${former} alumni`]
+    .filter(Boolean).join(' and ') + ' shown.';
 }
 
 function readGroup() {

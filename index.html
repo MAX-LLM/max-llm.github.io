@@ -68,7 +68,8 @@
           <button type="button" data-filter="all" aria-pressed="true">All</button>
           <button type="button" data-filter="research-staff" aria-pressed="false">Research staff</button>
           <button type="button" data-filter="phd-students" aria-pressed="false">PhD students</button>
-          <button type="button" data-filter="masters-medical-students" aria-pressed="false">MSc &amp; medical students</button>
+          <button type="button" data-filter="masters-medical-students" aria-pressed="false">Project students</button>
+          <button type="button" data-filter="alumni" aria-pressed="false">Alumni</button>
         </div>
       </div>
       <p class="visually-hidden" role="status" id="results"></p>
@@ -95,6 +96,18 @@
             </div>
           </div>
           <p class="project">AI-guided design of mRNA regulatory elements and protein–RNA therapeutics for neurodegenerative disease.</p>
+        </article>
+
+        <article class="person" data-group="research-staff">
+          <div class="identity">
+            <span class="portrait initials" aria-hidden="true">LZ</span>
+            <div>
+              <h3>Dr Leo Zhang</h3>
+              <p class="role">Postdoctoral Fellow</p>
+              <p class="affiliation">King’s College London</p>
+            </div>
+          </div>
+          <p class="project">Developing <a href="https://www.kcl.ac.uk/news/ai-could-help-identify-patients-at-risk-of-psychosis-more-quickly">ARIADNE</a>, an interview system that uses LLM agents to assess clinical high risk for psychosis.</p>
         </article>
 
         <article class="person" data-group="research-staff">
@@ -135,38 +148,39 @@
 
         <article class="person" data-group="masters-medical-students" id="masters-medical-students">
           <div class="identity">
-            <span class="portrait initials" aria-hidden="true">KK</span>
+            <span class="portrait initials" aria-hidden="true">HT</span>
             <div>
-              <h3>Keanu Khazanehdari</h3>
-              <p class="role">MSc Student</p>
-              <p class="affiliation">King’s College London</p>
+              <h3>Huo Tingyu</h3>
+              <p class="role">Student</p>
+              <p class="affiliation">MAX-LLM Lab</p>
             </div>
           </div>
-          <p class="project">Large language models for quantitative and qualitative clinical-trial data.</p>
+          <p class="project">Safety Benchmarking of LLMs in Healthcare: A Case Study in Mental Health</p>
         </article>
 
         <article class="person" data-group="masters-medical-students">
           <div class="identity">
-            <img class="portrait" src="assets/people/jeff-fang.jpeg" alt="Jeff Fang" width="96" height="96" loading="lazy">
+            <img class="portrait full-photo" src="assets/people/jasmine-abdy.png" alt="Jasmine Abdy" width="150" height="216" loading="lazy">
             <div>
-              <h3>Jeff Fang</h3>
-              <p class="role">MSc Student</p>
-              <p class="affiliation">King’s College London</p>
+              <h3>Jasmine Abdy</h3>
+              <p class="role">Student</p>
+              <p class="affiliation">MAX-LLM Lab</p>
             </div>
           </div>
-          <p class="project">Large language models for quantitative and qualitative clinical-trial data.</p>
+          <p class="project">A Clinician-in-the-Loop LLM Agent for Genetic Counselling in Motor Neuron Disease</p>
+          <p class="photo-credit">Photo © <a href="https://doi.org/10.1042/bio_2024_915">Jasmine Abdy</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license">CC BY-NC-ND 4.0</a></p>
         </article>
 
         <article class="person" data-group="masters-medical-students">
           <div class="identity">
-            <img class="portrait" src="assets/people/gabriella-adide.jpeg" alt="Gabriella Adide" width="96" height="96" loading="lazy">
+            <span class="portrait initials" aria-hidden="true">YW</span>
             <div>
-              <h3>Gabriella Adide</h3>
-              <p class="role">MSc Student</p>
-              <p class="affiliation">King’s College London</p>
+              <h3>Yanisa Wannasuphoprasit</h3>
+              <p class="role">Student</p>
+              <p class="affiliation">MAX-LLM Lab</p>
             </div>
           </div>
-          <p class="project">Practical LLM pipelines for responsible mental-health data processing.</p>
+          <p class="project">Horizon Aware Glucose Forecasting with Automatic Model Selection Using an LLM Agent</p>
         </article>
 
         <article class="person" data-group="masters-medical-students">
@@ -181,6 +195,31 @@
           <p class="project">Adaptive coaching with wearable data and large language models.</p>
         </article>
       </div>
+      <section id="alumni" aria-labelledby="alumni-title">
+        <h3 id="alumni-title">Alumni</h3>
+        <div class="alumni-list">
+          <article class="person" data-group="alumni">
+            <h4>Jeff Fang</h4>
+            <p class="role">Former MSc Student</p>
+            <p class="affiliation">King’s College London</p>
+            <p class="project">Large language models for quantitative and qualitative clinical-trial data.</p>
+          </article>
+
+          <article class="person" data-group="alumni">
+            <h4>Keanu Khazanehdari</h4>
+            <p class="role">Former MSc Student</p>
+            <p class="affiliation">King’s College London</p>
+            <p class="project">Large language models for quantitative and qualitative clinical-trial data.</p>
+          </article>
+
+          <article class="person" data-group="alumni">
+            <h4>Gabriella Adide</h4>
+            <p class="role">Former MSc Student</p>
+            <p class="affiliation">King’s College London</p>
+            <p class="project">Practical LLM pipelines for responsible mental-health data processing.</p>
+          </article>
+        </div>
+      </section>
     </section>
 
     <section id="research" class="research" aria-labelledby="research-title">
