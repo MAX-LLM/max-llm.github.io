@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 600" fill="none">
+  <defs>
+    <pattern id="points" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#285fde" opacity=".28"/>
+    </pattern>
+    <radialGradient id="fade">
+      <stop offset=".55" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="field">
+      <ellipse cx="338" cy="300" rx="338" ry="300" fill="url(#fade)"/>
+    </mask>
+    <g id="axis" stroke="#2864d6" stroke-width="1.25">
+      <path d="M-5 0H5M0-5V5"/>
+    </g>
+    <g id="node">
+      <circle r="10" fill="#fff" fill-opacity=".7" stroke="#8bbaf2"/>
+      <circle r="4.5" fill="#164cd8"/>
+    </g>
+  </defs>
+  <path fill="url(#points)" mask="url(#field)" d="M0 0H680V600H0z"/>
+  <g transform="translate(311 291)">
+    <g stroke="#4885e4">
+      <circle r="262" opacity=".31"/>
+      <circle r="277" stroke-dasharray="1 6.25" opacity=".66"/>
+      <path d="M-246-133A280 280 0 0 1-120-253M253 120A280 280 0 0 1 119 253" opacity=".58"/>
+      <ellipse rx="333" ry="155" transform="rotate(-29)" opacity=".53"/>
+      <ellipse rx="290" ry="181" transform="rotate(41)" opacity=".25"/>
+    </g>
+    <g opacity=".7">
+      <use href="#axis" x="-214" y="-199"/>
+      <use href="#axis" x="217" y="-187"/>
+      <use href="#axis" x="-190" y="213"/>
+      <use href="#axis" x="241" y="179"/>
+    </g>
+    <use href="#node" x="-131" y="-227"/>
+    <use href="#node" x="133" y="226"/>
+    <circle cx="213" cy="-153" r="5" fill="#02aee7"/>
+    <circle cx="-214" cy="151" r="4" fill="#02aee7"/>
+  </g>
+</svg>
