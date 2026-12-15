@@ -10,6 +10,10 @@ Place approved portraits in `assets/people/` without camera metadata. Keep the p
 
 When someone leaves the lab, move their profile to the Alumni section, keeping their project and former role. Alumni entries have no portrait or initials. The section uses the `alumni` ID, so its individual articles need only `data-group="alumni"`.
 
+## Update selected publications
+
+The three selected papers come from `_data/publications.json` in the personal website repository. Set `"featured": true` on the published first- or last-author records to show, then run `python3 _scripts/sync_publications.py ../personal/_data/publications.json` with the path to that checkout. Review and commit the updated static list in `index.html`. Both sites work independently after publication.
+
 ## Preview changes
 
 Run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root and visit [the local site](http://127.0.0.1:8000/). Test the role filters, the mobile menu and the links below before publishing.
@@ -23,4 +27,4 @@ The `/team/` shortcut leads to the same directory. The [CALREP Atlas](https://ma
 
 ## Assets
 
-The lab mark, social preview and original team portraits came from the previous team page. The lab supplied additional portraits. The decorative brain illustration was generated with OpenAI image generation. DM Sans and Newsreader are self-hosted under the SIL Open Font License. The GitHub mark is from Primer Octicons. The accompanying licence files are in [assets](assets/).
+The Clinical X logo, site icons and sharing image use King’s red (#E2231A), Oxford blue (#002147) and Imperial blue (#0000CD). The lettering uses outlined DM Sans. The original team portraits came from the previous team page. The lab supplied additional portraits. The decorative brain illustration was generated with OpenAI image generation. DM Sans and Newsreader are self-hosted under the SIL Open Font License. The GitHub mark is from Primer Octicons. The accompanying licence files are in [assets](assets/).
