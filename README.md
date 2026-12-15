@@ -20,7 +20,7 @@ Run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root and 
 
 - [Research staff](https://max-llm.github.io/#research-staff)
 - [PhD students](https://max-llm.github.io/#phd-students)
-- [MSc & medical students](https://max-llm.github.io/#masters-medical-students)
+- [Master’s & undergraduate students](https://max-llm.github.io/#masters-medical-students)
 - [Alumni](https://max-llm.github.io/#alumni)
 
 The `/team/` shortcut leads to the same directory. The [CALREP Atlas](https://max-llm.github.io/CALREP_atlas/) is published separately.
